@@ -1,0 +1,34 @@
+# ── Files excluded from the repository ──────────────────────────────────────
+# Only source code and README are tracked.
+
+# Local dev / interview notes
+ui.py
+information.txt
+CLAUDE_reliability_section.md
+download_data.py
+
+# Generated data & model artifacts
+data/
+fa_library/
+models/*.pkl
+models/*.joblib
+checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Env / secrets
+.env
+*.env.*
+
+# OS
+.DS_Store
+Thumbs.db
